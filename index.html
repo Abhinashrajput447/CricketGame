@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Bat Ball Stump Game</h1>
+        
+        <div class="score-board">
+            <div class="score-container">
+                <div>Your Score:</div>
+                <div id="userScore">0</div>
+            </div>
+            <div class="score-container">
+                <div>Computer Score:</div>
+                <div id="computerScore">0</div>
+            </div>
+        </div>
+
+        <div class="buttons-container">
+            <button onclick="playGame('Bat')">Bat</button>
+            <button onclick="playGame('Ball')">Ball</button>
+            <button onclick="playGame('Stump')">Stump</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
